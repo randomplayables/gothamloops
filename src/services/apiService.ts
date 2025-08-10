@@ -5,7 +5,7 @@
 
 // This now correctly uses the proxy for development and a real URL for production
 const API_BASE_URL = process.env.NODE_ENV === 'production'
-  ? 'https://randomplayables.com/api'
+  ? 'https://www.randomplayables.com/api'
   : '/api';
 
 console.log("Using API base URL:", API_BASE_URL);
